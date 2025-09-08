@@ -1,0 +1,5 @@
+101,Asep budiman,70;87;90;100
+102,Cantika,95;88;91;100
+103,Chealse,65;72;89;98
+104,Tegar,55;78;92;100
+99,FULAN JUMANDI,90
